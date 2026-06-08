@@ -1,0 +1,11 @@
+export const board = document.getElementById('tic-tac-toe-board');
+export const clearScoresBtn = document.getElementById('clear-btn');
+export const drawsScore = document.querySelector('.draws-score');
+export const newGameBtn = document.getElementById('new-btn');
+export const playerOne = document.querySelector('.player-one');
+export const playerOneInput = document.getElementById('player-one-input');
+export const playerOneScore = document.querySelector('.player-one-score');
+export const playerTwo = document.querySelector('.player-two');
+export const playerTwoInput = document.getElementById('player-two-input');
+export const playerTwoScore = document.querySelector('.player-two-score');
+export const winnersText = document.getElementById('winners-text');

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display" rel="stylesheet">
+
+    <!-- app's stylesheets -->
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="./styles/board.css">
+    <link rel="stylesheet" href="./styles/gameStatus.css">
+    <link rel="stylesheet" href="./styles/playerStats.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tic tac toe</title>
+    <script type="module" src="./main.js"></script>
+</head>
+
+<body>
+    <main class="game-container">
+        <h1>tic tac toe</h1>
+
+        <!-- playerStats.css -->
+        <div class="player-stats-grid">
+            <div class="player-one active">
+                <img src="./images/pigeon.png" alt="pigeon for X marker" />
+                <textarea id="player-one-input" aria-label="Player 1 Name">Player 1</textarea>
+                <p class="player-score player-one-score">0</p>
+            </div>
+            <div class="draws-col">
+                <span class="draws-spacer"></span>
+                <p class="draws-label">
+                    DRAWS
+                </p>
+                <p class="player-score draws-score">0</p>
+            </div>
+            <div class="player-two">
+                <img src="./images/taco.png" alt="taco for X marker" />
+                <textarea id="player-two-input" aria-label="Player 2 Name">Player 2</textarea>
+                <p class="player-score player-two-score">
+                    0
+                </p>
+            </div>
+        </div>
+
+        <!-- board.css -->
+        <div id="tic-tac-toe-board"></div>
+
+        <!-- gameStatus.css -->
+        <div class="game-status-container">
+            <p id="winners-text" aria-live="polite"></p>
+            <div class="btns-container">
+                <button type="button" id="clear-btn">CLEAR SCORES</button>
+                <button type="button" id="new-btn">NEW GAME</button>
+            </div>
+        </div>
+    </main>
+
+</body>
+
+</html>
