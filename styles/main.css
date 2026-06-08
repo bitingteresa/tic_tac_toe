@@ -1,7 +1,7 @@
 :root {
     --linden-green: #c5dda8;
     --acid-green: #4ef684;
-    --himalaya: #8acadc;
+    --blue-velvet: #2c3068;
 }
 
 @font-face {
@@ -33,10 +33,13 @@ html {
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover, auto;
+    min-height: 100%;
 }
 
 body {
     padding-bottom: 4rem;
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
 }
 
 h1 {

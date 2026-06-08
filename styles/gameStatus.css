@@ -16,6 +16,14 @@
     gap: 1rem;
 }
 
+#new-btn {
+    order: 1;
+}
+
+#clear-btn {
+    order: 2;
+}
+
 #clear-btn,
 #new-btn {
     font-family: "Jraot", system-ui;
@@ -30,12 +38,20 @@
 
 #clear-btn:hover,
 #new-btn:hover {
-    color: var(--himalaya);
-    border-color: var(--himalaya);
+    color: var(--blue-velvet);
+    border-color: var(--blue-velvet);
 }
 
 @media (min-width: 768px) {
     .btns-container {
         flex-direction: row;
+    }
+
+    #clear-btn {
+        order: 1;
+    }
+
+    #new-btn {
+        order: 2;
     }
 }
